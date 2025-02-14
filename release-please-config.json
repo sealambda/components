@@ -1,7 +1,6 @@
 {
   "packages": {
     "packages/core-components": {
-      "component": "core-components",
       "release-type": "node"
     }
   },
