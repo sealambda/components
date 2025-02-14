@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/sealambda/components/compare/core-components-v0.6.1...core-components-v0.6.2) (2025-02-14)
+
+
+### Bug Fixes
+
+* WTF ([39b6ed3](https://github.com/sealambda/components/commit/39b6ed3356898151008419cac9e10bbd69f2252d))
+
 ## [0.6.1](https://github.com/sealambda/components/compare/core-components-v0.6.0...core-components-v0.6.1) (2025-02-14)
 
 
