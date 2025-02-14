@@ -1,0 +1,25 @@
+# Changelog
+
+## 0.6.0 (2025-02-14)
+
+
+### Features
+
+* add seal-roulette ([3cef8b3](https://github.com/sealambda/components/commit/3cef8b3999080cddfed89e12180dc99f322cae91))
+
+
+### Bug Fixes
+
+* lint error ([3eb2916](https://github.com/sealambda/components/commit/3eb2916720c2fb49ef4a3f106627e2de94388cda))
+* package access ([83fdea5](https://github.com/sealambda/components/commit/83fdea54894ff0008435f683544316f34146be6d))
+* package name ([f9ffc28](https://github.com/sealambda/components/commit/f9ffc285fc8b851342dba75eb90a30fcc316642a))
+* remove old component ([2f71e59](https://github.com/sealambda/components/commit/2f71e59499b33c2172ec3a9225930af13af43b01))
+* responsive canvas ([60f8233](https://github.com/sealambda/components/commit/60f82334777206fb188ea7fd06964bf823f27f73))
+* stencil build ([93ab4ff](https://github.com/sealambda/components/commit/93ab4ff3305a72fb6a81190bcdbbdcef011ad10f))
+* test ([ed86865](https://github.com/sealambda/components/commit/ed868659bd3db41b93781d3ca598d2135915ae2f))
+* test ([ef19c86](https://github.com/sealambda/components/commit/ef19c86d6f5677bfc87055cd4476f41cd583fccf))
+
+
+### Continuous Integration
+
+* test release ([41ffcdc](https://github.com/sealambda/components/commit/41ffcdc165bcd671affc0c618254cc882ca830b5))
