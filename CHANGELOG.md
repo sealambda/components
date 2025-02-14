@@ -8,6 +8,13 @@
 
 - Giorgio Azzinnaro
 
+## [0.7.0](https://github.com/sealambda/components/compare/v0.6.1...v0.7.0) (2025-02-14)
+
+
+### Continuous Integration
+
+* linked ([232beec](https://github.com/sealambda/components/commit/232beec3ccf6a142b22c6b3d03209a53ef9774fd))
+
 ## [0.6.1](https://github.com/sealambda/components/compare/v0.6.0...v0.6.1) (2025-02-14)
 
 
