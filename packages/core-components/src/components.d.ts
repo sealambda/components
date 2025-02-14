@@ -8,20 +8,6 @@ import { HTMLStencilElement, JSXBase } from "@stencil/core/internal";
 import { SealRouletteArc } from "./components/seal-roulette/seal-roulette";
 export { SealRouletteArc } from "./components/seal-roulette/seal-roulette";
 export namespace Components {
-    interface MyComponent {
-        /**
-          * The first name
-         */
-        "first": string;
-        /**
-          * The last name
-         */
-        "last": string;
-        /**
-          * The middle name
-         */
-        "middle": string;
-    }
     interface SealRoulette {
         /**
           * The arcs of the wheel
@@ -43,12 +29,6 @@ export interface SealRouletteCustomEvent<T> extends CustomEvent<T> {
     target: HTMLSealRouletteElement;
 }
 declare global {
-    interface HTMLMyComponentElement extends Components.MyComponent, HTMLStencilElement {
-    }
-    var HTMLMyComponentElement: {
-        prototype: HTMLMyComponentElement;
-        new (): HTMLMyComponentElement;
-    };
     interface HTMLSealRouletteElementEventMap {
         "spinning": void;
         "stopped": [number, SealRouletteArc];
@@ -68,25 +48,10 @@ declare global {
         new (): HTMLSealRouletteElement;
     };
     interface HTMLElementTagNameMap {
-        "my-component": HTMLMyComponentElement;
         "seal-roulette": HTMLSealRouletteElement;
     }
 }
 declare namespace LocalJSX {
-    interface MyComponent {
-        /**
-          * The first name
-         */
-        "first"?: string;
-        /**
-          * The last name
-         */
-        "last"?: string;
-        /**
-          * The middle name
-         */
-        "middle"?: string;
-    }
     interface SealRoulette {
         /**
           * The arcs of the wheel
@@ -110,7 +75,6 @@ declare namespace LocalJSX {
         "radius"?: number;
     }
     interface IntrinsicElements {
-        "my-component": MyComponent;
         "seal-roulette": SealRoulette;
     }
 }
@@ -118,7 +82,6 @@ export { LocalJSX as JSX };
 declare module "@stencil/core" {
     export namespace JSX {
         interface IntrinsicElements {
-            "my-component": LocalJSX.MyComponent & JSXBase.HTMLAttributes<HTMLMyComponentElement>;
             "seal-roulette": LocalJSX.SealRoulette & JSXBase.HTMLAttributes<HTMLSealRouletteElement>;
         }
     }

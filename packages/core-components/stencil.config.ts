@@ -6,7 +6,7 @@ export const config: Config = {
   sourceMap: true,
 
   extras: {
-    experimentalImportInjection: true,
+    enableImportInjection: true,
   },
   outputTargets: [
     {
