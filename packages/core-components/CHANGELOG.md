@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.4](https://github.com/sealambda/components/compare/core-components-v0.6.3...core-components-v0.6.4) (2025-02-14)
+
+
+### Bug Fixes
+
+* publish? ([09bfdd9](https://github.com/sealambda/components/commit/09bfdd96618187fd2a4718a41d9297b1804075ca))
+
 ## [0.6.3](https://github.com/sealambda/components/compare/core-components-v0.6.2...core-components-v0.6.3) (2025-02-14)
 
 
