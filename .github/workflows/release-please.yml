@@ -10,34 +10,31 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      id-token: write # needed for provenance data generation
       pull-requests: write
+    outputs:
+      released: ${{ steps.release.outputs.releases_created }}
     steps:
-      - uses: googleapis/release-please-action@v4
+      - uses: googleapis/release-please-action@5c625bfb5d1ff62eadeeb3772007f7f66fdcf071 # v4
         id: release
-      # The logic below handles the npm publication:
-      - uses: actions/checkout@v4
-        # these if statements ensure that a publication only occurs when
-        # a new release is created:
-        if: ${{ steps.release.outputs.releases_created }}
-      - uses: pnpm/action-setup@v4
-        if: ${{ steps.release.outputs.releases_created }}
 
-      - name: Install Node
-        uses: actions/setup-node@v4
-        if: ${{ steps.release.outputs.releases_created }}
+  publish:
+    needs: release-please
+    if: needs.release-please.outputs.released == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          node-version: 23
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
           cache: 'pnpm'
-          registry-url: https://registry.npmjs.org/
       - run: pnpm install --frozen-lockfile
-        if: ${{ steps.release.outputs.releases_created }}
-      - uses: nrwl/nx-set-shas@v4
-        if: ${{ steps.release.outputs.releases_created }}
       - run: pnpm exec nx run-many -t lint build
-        if: ${{ steps.release.outputs.releases_created }}
-      - run: pnpm nx release publish
-        if: ${{ steps.release.outputs.releases_created }}
+      - run: pnpm exec nx release publish
         env:
-          NODE_AUTH_TOKEN: ${{secrets.NPM_TOKEN}}
           NPM_CONFIG_PROVENANCE: true
